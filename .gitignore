@@ -1,0 +1,39 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.venv/
+venv/
+backend/.venv/
+
+# Django
+staticfiles/
+
+# ChromaDB
+backend/chroma_db/
+backend/chroma_data/
+
+# Uploaded media
+backend/media/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
